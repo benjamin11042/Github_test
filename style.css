@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    box-sizing: border-box;
+}
+.container{
+    width:100%;
+    min-height: 100vh;
+    background: linear-gradient(360deg,#f51212,#200303);
+    padding: 10px;
+    }
+    .todo-list{
+        width: 100%;
+        max-width:540px;
+        background:#fff;
+        margin:100px auto 20px;
+        padding:40px 30px 70px;
+        border-radius: 10px;
+
+    }
+    .add{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: rgb(232, 219, 219);
+        border-radius: 20px;
+        padding-left:20px ;
+        margin-bottom: 25px;
+    }
+    input{
+        flex: 1;
+        border: none;
+        outline: none;
+        background: transparent;
+        padding: 10px;
+        font-weight:14px;
+    }
+    button{
+        border:none;
+        outline: none;
+        padding: 16px 50px;
+        background:red;
+        color:white;
+        font-size: 20px;
+        cursor:pointer;
+        border-radius: 30px;
+
+    }
+    ul li{
+        position: relative;
+        list-style-type:circle;
+        font-size: 20px;
+        padding: 12px 8px 12px 50px;
+        user-select:none;
+        cursor: pointer;
+
+    }
+    ul li.checked{
+        list-style-type: disc;
+        color: red;
+        text-decoration: line-through;
+    }
+   
+    ul li span{
+        position: absolute;
+        right: 0;
+        top:5px;
+        width:40px;
+        font-size: 20px;
+        height: 30px;
+        background-color: red;
+        text-align: center;
+        border-radius: 40%;
+        
+    }
+    ul li span:hover{
+        background: lightcoral;
+    }
